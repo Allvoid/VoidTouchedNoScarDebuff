@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <!-- Для каждой мысли: создаём список с VoidTouched -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThoughtDef[defName="Scarification_Extreme"][not(nullifyingHediffs)]</xpath>
+        <value>
+            <nullifyingHediffs>
+                <li>VoidTouched</li>
+            </nullifyingHediffs>
+        </value>
+    </Operation>
+
+    <!-- добавляем VoidTouched в существующий список -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThoughtDef[defName="Scarification_Extreme"]/nullifyingHediffs</xpath>
+        <value>
+            <li>VoidTouched</li>
+        </value>
+    </Operation>
+
+    <!-- Scarification_Heavy -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThoughtDef[defName="Scarification_Heavy"][not(nullifyingHediffs)]</xpath>
+        <value>
+            <nullifyingHediffs>
+                <li>VoidTouched</li>
+            </nullifyingHediffs>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThoughtDef[defName="Scarification_Heavy"]/nullifyingHediffs</xpath>
+        <value>
+            <li>VoidTouched</li>
+        </value>
+    </Operation>
+
+    <!-- Scarification_Minor -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThoughtDef[defName="Scarification_Minor"][not(nullifyingHediffs)]</xpath>
+        <value>
+            <nullifyingHediffs>
+                <li>VoidTouched</li>
+            </nullifyingHediffs>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThoughtDef[defName="Scarification_Minor"]/nullifyingHediffs</xpath>
+        <value>
+            <li>VoidTouched</li>
+        </value>
+    </Operation>
+</Patch>
