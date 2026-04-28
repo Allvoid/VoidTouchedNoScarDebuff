@@ -1,0 +1,12 @@
+<ModMetaData>
+  <name>Void Touched - No Scarification Debuff</name>
+  <author>Allvoid</author>
+  <description>
+    Void Touched regenerates scars, breaking scarification rituals. This mod removes the constant mood penalty for Void Touched pawns.
+    Requires Ideology and Anomaly.
+  </description>
+  <packageId>Allvoid.VoidTouchedNoScarDebuff</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+</ModMetaData>
